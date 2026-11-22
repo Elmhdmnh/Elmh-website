@@ -64,14 +64,6 @@
     "file":"feelingofbacktoschool.md"
   },
   {
-    "slug":"tolive",
-    "title":"活着",
-    "date":"2026-09-19",
-    "category":"life",
-    "excerpt":"宿舍对谈",
-    "file":"tolive.md"
-  },
-  {
     "slug":"ue5-triplanar-texture-sliding",
     "title":"UE5 材质笔记：三平面纹理为什么会在移动的模型表面滑动",
     "date":"2026-10-31",
