@@ -78,5 +78,13 @@
     "category":"life",
     "excerpt":"如果是我，我会怎么做？",
     "file":"ifthatisme.md"
+  },
+  {
+    "slug":"shit",
+    "title":"shit",
+    "date":"2026-12-13",
+    "category":"life",
+    "excerpt":"shit",
+    "file":"shit.md"
   }
 ]
